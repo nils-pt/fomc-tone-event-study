@@ -1,0 +1,17 @@
+# Daten: Rohtexte, Labels (CC BY-NC), Marktdaten, LLM-Ausgaben – nie ins Repo
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Umgebungen und Geheimnisse
+.env
+.venv/
+venv/
+
+# Editor und macOS
+.vscode/
+.DS_Store

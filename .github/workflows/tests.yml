@@ -1,0 +1,23 @@
+# Bei jedem Push: frischer Linux-Rechner, gepinnte requirements.txt installieren, pytest ausführen.
+# Die Tests dürfen nichts aus data/ brauchen (gitignored) – nur tests/fixtures/ und Mini-Daten.
+name: tests
+
+on: [push]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Tests
+        run: python -m pytest
