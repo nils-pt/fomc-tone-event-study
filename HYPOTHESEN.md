@@ -71,4 +71,20 @@ und für die Bewertung der Statements in Stufe 2.
 
 ## Nachträge
 
-*(keine)*
+### Nachtrag 1 – H1, Daten · 17.12.2026, vor dem Split und vor jedem Lauf
+
+**Anlass:** Trillion Dollar Words hat keine Dokument-Spalte. Die Ersatzgruppe `year`
+ist unzuverlässig: Von 193 Sätzen mit Jahreszahl im Text nennen 70 (36,3 %) ein Jahr,
+das mehr als 3 Jahre nach `year` liegt (Untergrenze, explorativer Check in Notebook 02).
+Von 46 mehrfach vorkommenden Sätzen haben 5 widersprüchliche Labels.
+
+**Änderung:** Statt nach Gruppe wird so gesplittet:
+1. Sätze mit widersprüchlichen Labels werden komplett entfernt (5 Sätze, 11 Zeilen)
+2. Die übrigen exakten Duplikate werden auf eine Zeile reduziert (41 Sätze)
+3. Geschichteter Zufallssplit nach Label, 80/20, Seed 42
+
+**Unverändert:** Maß, Kriterien, Erwartung und Bootstrap von H1 sowie die Regel für den
+Thinking-Test.
+
+**Grenze:** Ähnlich formulierte Sätze aus demselben Dokument können auf beiden Seiten
+des Splits liegen. Das macht die Ergebnisse beider Verfahren eher zu optimistisch.
