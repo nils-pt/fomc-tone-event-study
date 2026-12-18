@@ -13,3 +13,4 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"            # unveränderte Downloads (Roh-HTML)
 INTERIM_DIR = DATA_DIR / "interim"    # Zwischenstände, z. B. statement_urls.csv
+RESULTS_DIR = PROJECT_ROOT / "reports" / "ergebnisse"
