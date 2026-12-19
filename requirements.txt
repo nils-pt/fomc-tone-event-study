@@ -6,3 +6,4 @@ soupsieve==4.1.4
 pyarrow==26.0.1
 datasets==5.2.0
 scikit-learn==1.10.0
+ollama==0.6.5
